@@ -16,3 +16,6 @@ scratchpad/*
 .env.test.local
 .env.production.local
 package-json.lock
+/dist
+/node_modules
+package-lock.json
